@@ -16,6 +16,6 @@ spec:
     spec:
       containers:
       - name: java-app
-        image: sumitdev151301/cicd:replaceImageTag
+        image: sumitdev151301/cicd:1
         ports:
         - containerPort: 8080
